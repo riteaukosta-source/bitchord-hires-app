@@ -35,7 +35,7 @@ public class MainActivity extends Activity {
         web.setWebViewClient(new WebViewClient());
         web.setWebChromeClient(new WebChromeClient());
         web.setBackgroundColor(0xFF000000);
-        web.loadUrl("https://bitchord-hires.vercel.app/");
+        web.loadUrl("https://bitchord-hires.vercel.app/?app=1");
 
         setContentView(web);
         startForegroundService(new Intent(this, PlayerService.class));
